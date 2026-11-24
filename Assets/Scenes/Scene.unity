@@ -260,15 +260,15 @@ RectTransform:
   m_GameObject: {fileID: 127607654}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: -0}
-  m_LocalScale: {x: 2.12, y: 1.43, z: 1.88}
+  m_LocalScale: {x: 1.6347319, y: 1.0441145, z: 1.88}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1085931944}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -551, y: -4.8}
-  m_SizeDelta: {x: 90.8, y: 76.2}
+  m_AnchoredPosition: {x: -414.5, y: -124.3}
+  m_SizeDelta: {x: 83.4145, y: 77.9686}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &127607656
 MonoBehaviour:
@@ -1340,7 +1340,7 @@ RectTransform:
   m_GameObject: {fileID: 686170507}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.97442, y: 1, z: 1}
+  m_LocalScale: {x: 0.75137526, y: 0.73015, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1263382933}
@@ -1348,8 +1348,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: -417.9897, y: -286}
-  m_SizeDelta: {x: 371.831, y: 115.4025}
+  m_AnchoredPosition: {x: -301.14627, y: -317.66028}
+  m_SizeDelta: {x: 341.5871, y: 118.0811}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &686170509
 MonoBehaviour:
@@ -2181,7 +2181,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -40.208, y: 2.2567}
+  m_AnchoredPosition: {x: -34.971306, y: 20}
   m_SizeDelta: {x: 291.41, y: 119.92}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1263382934
@@ -2321,15 +2321,15 @@ RectTransform:
   m_GameObject: {fileID: 1333556677}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.7711, y: 0.73015, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1085931944}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -553.5, y: -154.4}
-  m_SizeDelta: {x: 35.3799, y: 31.1717}
+  m_AnchoredPosition: {x: -384.74454, y: -146.71855}
+  m_SizeDelta: {x: 32.5022, y: 31.8952}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1333556679
 MonoBehaviour:
@@ -2396,15 +2396,15 @@ RectTransform:
   m_GameObject: {fileID: 1358616721}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.7711, y: 0.73015, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1085931944}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -553.5, y: -117.3}
-  m_SizeDelta: {x: 35.3799, y: 31.1717}
+  m_AnchoredPosition: {x: -384.74454, y: -110.10602}
+  m_SizeDelta: {x: 32.5022, y: 31.8952}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1358616723
 MonoBehaviour:
@@ -2839,7 +2839,7 @@ MonoBehaviour:
   runningSpeed: 9
   jumpStrength: 7
   gravity: 30
-  mew: {fileID: 1523888001}
+  jumpingSound: {fileID: 1523888001}
   sensitivity: 1
   angleLimit: 90
 --- !u!143 &1498826554
@@ -2901,7 +2901,7 @@ GameObject:
   - component: {fileID: 1523888000}
   - component: {fileID: 1523888001}
   m_Layer: 0
-  m_Name: Mew
+  m_Name: Jump
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2933,7 +2933,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 071d09d435653b544a324f196acd5920, type: 3}
+  m_Resource: {fileID: 8300000, guid: bbd56332d2a67d24cb45dd82671322b0, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 0.55
   m_Pitch: 1
@@ -3924,7 +3924,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: bb0f4e7fadc59894ab5524614881160b, type: 3}
+  m_Resource: {fileID: 8300000, guid: 150ffa850b2de704ca60f1c7976e874a, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 0.379
   m_Pitch: 1

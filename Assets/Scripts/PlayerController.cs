@@ -4,6 +4,21 @@ using UnityEngine.Rendering;
 
 [RequireComponent(typeof(CharacterController))]
 
+public class StartMenu : MonoBehaviour
+{
+    public void PlayGame()
+    {
+        Debug.Log("Opening Game");
+    }
+    public void OpenOptions()
+    {
+        Debug.Log("Opening options");
+    }
+    public void QuitGame()
+    {
+        Debug.Log("Game Close");
+    }
+}
 public class PlayerController : MonoBehaviour
 {
     private Camera mainCamera;
